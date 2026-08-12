@@ -211,6 +211,7 @@ describe("session.retry.retryable", () => {
     "connect ECONNREFUSED",
     "request ETIMEDOUT",
     "failed to fetch",
+    "unknown certificate verification error",
     "EAI_AGAIN",
     "response timed out",
     "Please retry your request",
