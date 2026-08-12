@@ -17,7 +17,7 @@ jobs:
       - uses: ./.github/actions/setup-bun
 
       - name: Build OpenCode
-        run: bun --cwd packages/opencode run build --single --skip-install
+        run: bun --cwd packages/opencode run build -- --single --skip-install
 
       - name: Verify binary
         run: ./packages/opencode/dist/opencode-darwin-arm64/bin/opencode --version
